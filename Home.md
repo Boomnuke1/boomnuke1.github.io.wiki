@@ -1,1 +1,1 @@
-`location.href = /`
+Welcome!
